@@ -1,0 +1,19 @@
+# dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# environment secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+server/.env
+
+# build output
+client/dist/
+
+# logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
