@@ -715,3 +715,9 @@ main{flex:1;min-height:60vh}
   .logo-nav svg{height:1.8em}
   .tn-links{gap:10px}
 }
+/* ============ Mobile searchbar overflow fix ============ */
+.searchbar{max-width:94vw;box-sizing:border-box}
+.q{min-width:0}
+.q input{min-width:0;width:100%;text-overflow:ellipsis}
+.loc{min-width:0}
+.loc-btn{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
