@@ -1,5 +1,7 @@
 # 🍜 FoodNest — Full-Stack Food Ordering Platform
 
+Live Demo: https://foodnest-fullstack.onrender.com/
+
 Production-grade rebuild: **React (Vite) + Node/Express + PostgreSQL + JWT + Razorpay + Cloudinary**.
 
 ## Features
